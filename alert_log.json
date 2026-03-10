@@ -1,0 +1,452 @@
+[
+  {
+    "timestamp": 1772491930.389487,
+    "ear_value": 0.2978,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772492008.5962524,
+    "ear_value": 0.2655,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772492050.9249291,
+    "ear_value": 0.2401,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772492065.605559,
+    "ear_value": 0.3043,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772492077.875958,
+    "ear_value": 0.1177,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772492081.4689562,
+    "ear_value": 0.2766,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772492090.140868,
+    "ear_value": 0.2926,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772493519.9059114,
+    "ear_value": 0.2858,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772493522.9532971,
+    "ear_value": 0.2773,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494118.4217892,
+    "ear_value": 0.2849,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494126.9293406,
+    "ear_value": 0.2998,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494140.2603126,
+    "ear_value": 0.2759,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494170.2881138,
+    "ear_value": 0.3087,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494180.5753794,
+    "ear_value": 0.224,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494185.4283493,
+    "ear_value": 0.2563,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494844.3052514,
+    "ear_value": 0.2334,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494847.331539,
+    "ear_value": 0.2417,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494870.1233559,
+    "ear_value": 0.2598,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772494890.4089217,
+    "ear_value": 0.2945,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565471.1062636,
+    "ear_value": 0.2316,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565510.3441403,
+    "ear_value": 0.3044,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565519.5969434,
+    "ear_value": 0.2285,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565589.1460686,
+    "ear_value": 0.2255,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565631.725971,
+    "ear_value": 0.1753,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565660.641494,
+    "ear_value": 0.2834,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565729.118317,
+    "ear_value": 0.2811,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565738.257187,
+    "ear_value": 0.26,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565741.2859445,
+    "ear_value": 0.3086,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772565764.40125,
+    "ear_value": 0.2373,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568239.024535,
+    "ear_value": 0.2649,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568254.9927742,
+    "ear_value": 0.2329,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568258.1142948,
+    "ear_value": 0.289,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568265.715111,
+    "ear_value": 0.2654,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568435.5469806,
+    "ear_value": 0.1971,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568508.1548612,
+    "ear_value": 0.2622,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568600.55862,
+    "ear_value": 0.2489,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568618.8458831,
+    "ear_value": 0.2734,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568642.737495,
+    "ear_value": 0.2173,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568647.7007844,
+    "ear_value": 0.2016,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568764.9410546,
+    "ear_value": 0.2498,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772568836.5991282,
+    "ear_value": 0.2721,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569072.148688,
+    "ear_value": 0.2669,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569075.2114618,
+    "ear_value": 0.2941,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569078.4968784,
+    "ear_value": 0.2708,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569081.8351152,
+    "ear_value": 0.2516,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569575.4401455,
+    "ear_value": 0.2729,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569578.4777858,
+    "ear_value": 0.2389,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569581.5168417,
+    "ear_value": 0.2665,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569584.5229564,
+    "ear_value": 0.2996,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569588.783051,
+    "ear_value": 0.2993,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569598.7516944,
+    "ear_value": 0.2893,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569836.5870886,
+    "ear_value": 0.278,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569839.5945323,
+    "ear_value": 0.2491,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569842.6320283,
+    "ear_value": 0.249,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772569845.658282,
+    "ear_value": 0.247,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570139.4862256,
+    "ear_value": 0.2815,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570170.749354,
+    "ear_value": 0.1684,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570182.7462265,
+    "ear_value": 0.2221,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570185.7834265,
+    "ear_value": 0.2888,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570201.381591,
+    "ear_value": 0.2849,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570205.6870635,
+    "ear_value": 0.2213,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570210.4607072,
+    "ear_value": 0.2464,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772570217.2518458,
+    "ear_value": 0.2738,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571164.9047117,
+    "ear_value": 0.3065,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571376.2202458,
+    "ear_value": 0.2674,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571494.0367444,
+    "ear_value": 0.2985,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571560.5843983,
+    "ear_value": 0.1631,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571582.7546582,
+    "ear_value": 0.3031,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571586.586054,
+    "ear_value": 0.2683,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571611.5194871,
+    "ear_value": 0.3087,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571629.9058657,
+    "ear_value": 0.1916,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571640.2361789,
+    "ear_value": 0.2535,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571656.4770958,
+    "ear_value": 0.2649,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571662.2709172,
+    "ear_value": 0.2532,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  },
+  {
+    "timestamp": 1772571696.8643346,
+    "ear_value": 0.2686,
+    "device_id": "jetson-nano-01",
+    "event": "drowsiness_detected"
+  }
+]
